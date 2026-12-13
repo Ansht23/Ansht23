@@ -4,7 +4,7 @@
 
 I’m a developer based in Bhilwara, Rajasthan. I build web apps with **Next.js, TypeScript and Node.js**. I care about the little details that make an interface feel right, from a cart that remembers your prints to a task board you can use without a mouse.
 
-[Portfolio ↗](https://anshtiwari.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ansh-tiwari23/) · [Email](mailto:anshtiwari231102@gmail.com)
+[Portfolio ↗](https://anshtiwari.vercel.app) · [Résumé (PDF)](https://anshtiwari.vercel.app/Ansh_Tiwari_Resume.pdf?v=d05281e8) · [LinkedIn](https://www.linkedin.com/in/ansh-tiwari23/) · [Email](mailto:anshtiwari231102@gmail.com)
 
 ## Three projects you can try
 
