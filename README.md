@@ -6,7 +6,18 @@ I’m a developer based in Bhilwara, Rajasthan. I build web apps with **Next.js,
 
 [Portfolio ↗](https://anshtiwari.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ansh-tiwari23/) · [Email](mailto:anshtiwari231102@gmail.com)
 
-## Three things you can try
+## Three projects you can try
+
+| Project | Give it a spin | Code |
+| --- | --- | --- |
+| [**Maison ↗**](https://maison-ansht23.vercel.app) | Place a demo order with `MAISON10`, then pack it in [Studio](https://maison-ansht23.vercel.app/admin). | [Source](https://github.com/Ansht23/maison) |
+| [**Flowdesk ↗**](https://flowdesk-ansht23.vercel.app) | Plan a release, invite a teammate and follow a task from the board to the calendar. | [Source](https://github.com/Ansht23/flowdesk) |
+| [**DevLens ↗**](https://devlens-ansht23.vercel.app) | Compare two public GitHub repos and download a Markdown report. | [Source](https://github.com/Ansht23/devlens) |
+
+All three use Next.js and TypeScript on Vercel, with PostgreSQL on Neon. I built each around a different data problem — keeping inventory accurate, coordinating simultaneous edits and handling GitHub’s request limits.
+
+<details>
+<summary>Explore three smaller experiments</summary>
 
 | Project | Give it a spin | Code |
 | --- | --- | --- |
@@ -16,13 +27,15 @@ I’m a developer based in Bhilwara, Rajasthan. I build web apps with **Next.js,
 
 The demos validate changes through a Node.js API and save them in your browser. Clone a repo to run the SQLite version locally.
 
+</details>
+
 ## `stack.ts`
 
 ```ts
 const toolkit = {
   interface: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
   backend:   ["Node.js", "REST APIs"],
-  data:      ["PostgreSQL", "Supabase", "SQLite"],
+  data:      ["PostgreSQL", "Neon", "Prisma", "Supabase", "SQLite"],
   platforms: ["Shopify", "Wix Studio"],
   tools:     ["Git", "Postman", "Figma", "Vercel"],
 } as const
